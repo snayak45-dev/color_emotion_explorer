@@ -43,6 +43,8 @@ The paper sums up 128 years of colour–emotion research in long static tables. 
 Requires Node.js 18 or newer.
 
 ```bash
+git clone https://github.com/<your-username>/<repo-name>.git
+cd <repo-name>
 npm install
 npx vite          # dev server at http://localhost:5173
 npx vite build    # static build in dist/
